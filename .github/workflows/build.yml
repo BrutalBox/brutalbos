@@ -1,0 +1,36 @@
+name: Zbuduj BoxUlepsz.jar
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Pobierz kod
+        uses: actions/checkout@v4
+
+      - name: Ustaw Java 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '25'
+
+      - name: Skonfiguruj Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 'current'
+
+      - name: Zbuduj plik .jar
+        working-directory: BoxUlepsz
+        run: |
+          test -f settings.gradle.kts || echo 'rootProject.name = "BoxUlepsz"' > settings.gradle.kts
+          gradle build
+
+      - name: Wyślij gotowy .jar do pobrania
+        uses: actions/upload-artifact@v4
+        with:
+          name: BoxUlepsz-26.4-jar
+          path: BoxUlepsz/build/libs/*.jar
