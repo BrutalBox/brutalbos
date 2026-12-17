@@ -1,0 +1,801 @@
+# ========================================================
+# BoxUlepsz - Konfiguracja główna (Minecraft 26.4)
+# Wymaga: Paper 26.4+ (Java 25) oraz Vault + plugin ekonomii
+# Kolory obsługują format MiniMessage (<gold>, <gradient:...>, <#FF5500>)
+# ========================================================
+
+settings:
+  command: 'ulepsz'
+  currency-symbol: '$'
+  sound-success: 'ENTITY_PLAYER_LEVELUP'
+  sound-error: 'ENTITY_VILLAGER_NO'
+  require-item-in-inventory: true
+  allow-insert-custom-items: true
+  preserve-custom-enchants: true
+
+messages:
+  prefix: '<gradient:#F59E0B:#FBBF24><bold>BoxUlepsz</bold></gradient> <dark_gray>»</dark_gray> '
+  upgrade-success: '<green>Ulepszono <gold>{item}</gold> na poziom <yellow>{level}</yellow> za <gold>{cost}</gold>!</green>'
+  upgrade-all-success: '<green>Ulepszono cały dostępny set (<yellow>{count} elem.</yellow>) za <gold>{cost}</gold>!</green>'
+  not-enough-money: '<red>Nie masz wystarczająco pieniędzy! Brakuje Ci <gold>{missing}</gold>.</red>'
+  max-level-reached: '<yellow>Ten przedmiot osiągnął już maksymalny poziom ulepszenia!</yellow>'
+  no-economy: '<red>Błąd serwera: Brak podpiętej ekonomii Vault!</red>'
+  only-player: '<red>Tej komendy może użyć tylko gracz!</red>'
+  reloaded: '<green>Przeładowano konfigurację BoxUlepsz!</green>'
+
+upgrades:
+  helmet:
+    label: 'Hełm'
+    group: 'set'
+    gui-slot: 10
+    tiers:
+      '1':
+        name: '<gray>Skórzany Hełm <dark_gray>[Set I]</dark_gray></gray>'
+        material: 'LEATHER_HELMET'
+        cost: 0
+        unbreakable: false
+        enchants:
+          protection: 1
+          unbreaking: 1
+      '2':
+        name: '<gray>Wzmocniony Skórzany Hełm <dark_gray>[Set II]</dark_gray></gray>'
+        material: 'LEATHER_HELMET'
+        cost: 2000
+        unbreakable: false
+        enchants:
+          protection: 1
+          unbreaking: 2
+      '3':
+        name: '<white>Kolczy Hełm <dark_gray>[Set III]</dark_gray></white>'
+        material: 'CHAINMAIL_HELMET'
+        cost: 4500
+        unbreakable: true
+        enchants:
+          protection: 2
+          unbreaking: 2
+      '4':
+        name: '<yellow>Złoty Hełm <dark_gray>[Set IV]</dark_gray></yellow>'
+        material: 'GOLDEN_HELMET'
+        cost: 9000
+        unbreakable: true
+        enchants:
+          protection: 2
+          unbreaking: 3
+      '5':
+        name: '<aqua>Żelazny Hełm <dark_gray>[Set V]</dark_gray></aqua>'
+        material: 'IRON_HELMET'
+        cost: 16000
+        unbreakable: true
+        enchants:
+          protection: 3
+          unbreaking: 3
+      '6':
+        name: '<aqua>Hartowany Hełm <dark_gray>[Set VI]</dark_gray></aqua>'
+        material: 'IRON_HELMET'
+        cost: 28000
+        unbreakable: true
+        enchants:
+          protection: 3
+          unbreaking: 4
+          respiration: 2
+      '7':
+        name: '<blue>Diamentowy Hełm <dark_gray>[Set VII]</dark_gray></blue>'
+        material: 'DIAMOND_HELMET'
+        cost: 48000
+        unbreakable: true
+        enchants:
+          protection: 4
+          unbreaking: 4
+      '8':
+        name: '<blue>Rycerski Hełm <dark_gray>[Set VIII]</dark_gray></blue>'
+        material: 'DIAMOND_HELMET'
+        cost: 80000
+        unbreakable: true
+        enchants:
+          protection: 4
+          unbreaking: 5
+          respiration: 3
+          aqua_affinity: 1
+      '9':
+        name: '<light_purple>Elitarny Hełm <dark_gray>[Set IX]</dark_gray></light_purple>'
+        material: 'DIAMOND_HELMET'
+        cost: 130000
+        unbreakable: true
+        enchants:
+          protection: 5
+          unbreaking: 5
+      '10':
+        name: '<dark_purple>Netherytowy Hełm <dark_gray>[Set X]</dark_gray></dark_purple>'
+        material: 'NETHERITE_HELMET'
+        cost: 200000
+        unbreakable: true
+        enchants:
+          protection: 5
+          unbreaking: 6
+          respiration: 3
+          aqua_affinity: 1
+          thorns: 2
+          mending: 1
+      '11':
+        name: '<gold>Królewski Hełm <dark_gray>[Set XI]</dark_gray></gold>'
+        material: 'NETHERITE_HELMET'
+        cost: 310000
+        unbreakable: true
+        enchants:
+          protection: 6
+          unbreaking: 6
+          mending: 1
+      '12':
+        name: '<gradient:#F59E0B:#EF4444><bold>Mityczny Hełm <dark_gray>[Set XII]</dark_gray></bold></gradient>'
+        material: 'NETHERITE_HELMET'
+        cost: 480000
+        unbreakable: true
+        enchants:
+          protection: 6
+          unbreaking: 7
+          respiration: 3
+          aqua_affinity: 1
+          thorns: 3
+          mending: 1
+  chestplate:
+    label: 'Klata'
+    group: 'set'
+    gui-slot: 12
+    tiers:
+      '1':
+        name: '<gray>Skórzana Klata <dark_gray>[Set I]</dark_gray></gray>'
+        material: 'LEATHER_CHESTPLATE'
+        cost: 0
+        unbreakable: false
+        enchants:
+          protection: 1
+          unbreaking: 1
+      '2':
+        name: '<gray>Wzmocniona Skórzana Klata <dark_gray>[Set II]</dark_gray></gray>'
+        material: 'LEATHER_CHESTPLATE'
+        cost: 3000
+        unbreakable: false
+        enchants:
+          protection: 1
+          unbreaking: 2
+      '3':
+        name: '<white>Kolcza Klata <dark_gray>[Set III]</dark_gray></white>'
+        material: 'CHAINMAIL_CHESTPLATE'
+        cost: 6500
+        unbreakable: true
+        enchants:
+          protection: 2
+          unbreaking: 2
+      '4':
+        name: '<yellow>Złota Klata <dark_gray>[Set IV]</dark_gray></yellow>'
+        material: 'GOLDEN_CHESTPLATE'
+        cost: 12500
+        unbreakable: true
+        enchants:
+          protection: 2
+          unbreaking: 3
+      '5':
+        name: '<aqua>Żelazna Klata <dark_gray>[Set V]</dark_gray></aqua>'
+        material: 'IRON_CHESTPLATE'
+        cost: 22000
+        unbreakable: true
+        enchants:
+          protection: 3
+          unbreaking: 3
+      '6':
+        name: '<aqua>Hartowana Klata <dark_gray>[Set VI]</dark_gray></aqua>'
+        material: 'IRON_CHESTPLATE'
+        cost: 38000
+        unbreakable: true
+        enchants:
+          protection: 3
+          unbreaking: 4
+      '7':
+        name: '<blue>Diamentowa Klata <dark_gray>[Set VII]</dark_gray></blue>'
+        material: 'DIAMOND_CHESTPLATE'
+        cost: 64000
+        unbreakable: true
+        enchants:
+          protection: 4
+          unbreaking: 4
+      '8':
+        name: '<blue>Rycerska Klata <dark_gray>[Set VIII]</dark_gray></blue>'
+        material: 'DIAMOND_CHESTPLATE'
+        cost: 105000
+        unbreakable: true
+        enchants:
+          protection: 4
+          unbreaking: 5
+          thorns: 1
+      '9':
+        name: '<light_purple>Elitarna Klata <dark_gray>[Set IX]</dark_gray></light_purple>'
+        material: 'DIAMOND_CHESTPLATE'
+        cost: 170000
+        unbreakable: true
+        enchants:
+          protection: 5
+          unbreaking: 5
+      '10':
+        name: '<dark_purple>Netherytowa Klata <dark_gray>[Set X]</dark_gray></dark_purple>'
+        material: 'NETHERITE_CHESTPLATE'
+        cost: 260000
+        unbreakable: true
+        enchants:
+          protection: 5
+          unbreaking: 6
+          thorns: 2
+          mending: 1
+      '11':
+        name: '<gold>Królewska Klata <dark_gray>[Set XI]</dark_gray></gold>'
+        material: 'NETHERITE_CHESTPLATE'
+        cost: 400000
+        unbreakable: true
+        enchants:
+          protection: 6
+          unbreaking: 6
+          thorns: 3
+          mending: 1
+      '12':
+        name: '<gradient:#F59E0B:#EF4444><bold>Mityczna Klata <dark_gray>[Set XII]</dark_gray></bold></gradient>'
+        material: 'NETHERITE_CHESTPLATE'
+        cost: 620000
+        unbreakable: true
+        enchants:
+          protection: 6
+          unbreaking: 7
+          thorns: 3
+          mending: 1
+  leggings:
+    label: 'Spodnie'
+    group: 'set'
+    gui-slot: 14
+    tiers:
+      '1':
+        name: '<gray>Skórzane Spodnie <dark_gray>[Set I]</dark_gray></gray>'
+        material: 'LEATHER_LEGGINGS'
+        cost: 0
+        unbreakable: false
+        enchants:
+          protection: 1
+          unbreaking: 1
+      '2':
+        name: '<gray>Wzmocnione Skórzane Spodnie <dark_gray>[Set II]</dark_gray></gray>'
+        material: 'LEATHER_LEGGINGS'
+        cost: 2500
+        unbreakable: false
+        enchants:
+          protection: 1
+          unbreaking: 2
+      '3':
+        name: '<white>Kolcze Spodnie <dark_gray>[Set III]</dark_gray></white>'
+        material: 'CHAINMAIL_LEGGINGS'
+        cost: 5500
+        unbreakable: true
+        enchants:
+          protection: 2
+          unbreaking: 2
+      '4':
+        name: '<yellow>Złote Spodnie <dark_gray>[Set IV]</dark_gray></yellow>'
+        material: 'GOLDEN_LEGGINGS'
+        cost: 11000
+        unbreakable: true
+        enchants:
+          protection: 2
+          unbreaking: 3
+      '5':
+        name: '<aqua>Żelazne Spodnie <dark_gray>[Set V]</dark_gray></aqua>'
+        material: 'IRON_LEGGINGS'
+        cost: 19000
+        unbreakable: true
+        enchants:
+          protection: 3
+          unbreaking: 3
+      '6':
+        name: '<aqua>Hartowane Spodnie <dark_gray>[Set VI]</dark_gray></aqua>'
+        material: 'IRON_LEGGINGS'
+        cost: 33000
+        unbreakable: true
+        enchants:
+          protection: 3
+          unbreaking: 4
+      '7':
+        name: '<blue>Diamentowe Spodnie <dark_gray>[Set VII]</dark_gray></blue>'
+        material: 'DIAMOND_LEGGINGS'
+        cost: 56000
+        unbreakable: true
+        enchants:
+          protection: 4
+          unbreaking: 4
+      '8':
+        name: '<blue>Rycerskie Spodnie <dark_gray>[Set VIII]</dark_gray></blue>'
+        material: 'DIAMOND_LEGGINGS'
+        cost: 92000
+        unbreakable: true
+        enchants:
+          protection: 4
+          unbreaking: 5
+          swift_sneak: 1
+      '9':
+        name: '<light_purple>Elitarne Spodnie <dark_gray>[Set IX]</dark_gray></light_purple>'
+        material: 'DIAMOND_LEGGINGS'
+        cost: 150000
+        unbreakable: true
+        enchants:
+          protection: 5
+          unbreaking: 5
+      '10':
+        name: '<dark_purple>Netherytowe Spodnie <dark_gray>[Set X]</dark_gray></dark_purple>'
+        material: 'NETHERITE_LEGGINGS'
+        cost: 230000
+        unbreakable: true
+        enchants:
+          protection: 5
+          unbreaking: 6
+          swift_sneak: 2
+          mending: 1
+      '11':
+        name: '<gold>Królewskie Spodnie <dark_gray>[Set XI]</dark_gray></gold>'
+        material: 'NETHERITE_LEGGINGS'
+        cost: 355000
+        unbreakable: true
+        enchants:
+          protection: 6
+          unbreaking: 6
+          mending: 1
+      '12':
+        name: '<gradient:#F59E0B:#EF4444><bold>Mityczne Spodnie <dark_gray>[Set XII]</dark_gray></bold></gradient>'
+        material: 'NETHERITE_LEGGINGS'
+        cost: 550000
+        unbreakable: true
+        enchants:
+          protection: 6
+          unbreaking: 7
+          swift_sneak: 3
+          mending: 1
+  boots:
+    label: 'Buty'
+    group: 'set'
+    gui-slot: 16
+    tiers:
+      '1':
+        name: '<gray>Skórzane Buty <dark_gray>[Set I]</dark_gray></gray>'
+        material: 'LEATHER_BOOTS'
+        cost: 0
+        unbreakable: false
+        enchants:
+          protection: 1
+          unbreaking: 1
+      '2':
+        name: '<gray>Wzmocnione Skórzane Buty <dark_gray>[Set II]</dark_gray></gray>'
+        material: 'LEATHER_BOOTS'
+        cost: 2000
+        unbreakable: false
+        enchants:
+          protection: 1
+          unbreaking: 2
+      '3':
+        name: '<white>Kolcze Buty <dark_gray>[Set III]</dark_gray></white>'
+        material: 'CHAINMAIL_BOOTS'
+        cost: 4500
+        unbreakable: true
+        enchants:
+          protection: 2
+          unbreaking: 2
+      '4':
+        name: '<yellow>Złote Buty <dark_gray>[Set IV]</dark_gray></yellow>'
+        material: 'GOLDEN_BOOTS'
+        cost: 9000
+        unbreakable: true
+        enchants:
+          protection: 2
+          unbreaking: 3
+      '5':
+        name: '<aqua>Żelazne Buty <dark_gray>[Set V]</dark_gray></aqua>'
+        material: 'IRON_BOOTS'
+        cost: 16000
+        unbreakable: true
+        enchants:
+          protection: 3
+          unbreaking: 3
+          feather_falling: 2
+      '6':
+        name: '<aqua>Hartowane Buty <dark_gray>[Set VI]</dark_gray></aqua>'
+        material: 'IRON_BOOTS'
+        cost: 28000
+        unbreakable: true
+        enchants:
+          protection: 3
+          unbreaking: 4
+      '7':
+        name: '<blue>Diamentowe Buty <dark_gray>[Set VII]</dark_gray></blue>'
+        material: 'DIAMOND_BOOTS'
+        cost: 48000
+        unbreakable: true
+        enchants:
+          protection: 4
+          unbreaking: 4
+          feather_falling: 3
+          depth_strider: 2
+      '8':
+        name: '<blue>Rycerskie Buty <dark_gray>[Set VIII]</dark_gray></blue>'
+        material: 'DIAMOND_BOOTS'
+        cost: 80000
+        unbreakable: true
+        enchants:
+          protection: 4
+          unbreaking: 5
+      '9':
+        name: '<light_purple>Elitarne Buty <dark_gray>[Set IX]</dark_gray></light_purple>'
+        material: 'DIAMOND_BOOTS'
+        cost: 130000
+        unbreakable: true
+        enchants:
+          protection: 5
+          unbreaking: 5
+          feather_falling: 4
+          depth_strider: 3
+      '10':
+        name: '<dark_purple>Netherytowe Buty <dark_gray>[Set X]</dark_gray></dark_purple>'
+        material: 'NETHERITE_BOOTS'
+        cost: 200000
+        unbreakable: true
+        enchants:
+          protection: 5
+          unbreaking: 6
+          mending: 1
+      '11':
+        name: '<gold>Królewskie Buty <dark_gray>[Set XI]</dark_gray></gold>'
+        material: 'NETHERITE_BOOTS'
+        cost: 310000
+        unbreakable: true
+        enchants:
+          protection: 6
+          unbreaking: 6
+          feather_falling: 4
+          depth_strider: 3
+          mending: 1
+      '12':
+        name: '<gradient:#F59E0B:#EF4444><bold>Mityczne Buty <dark_gray>[Set XII]</dark_gray></bold></gradient>'
+        material: 'NETHERITE_BOOTS'
+        cost: 480000
+        unbreakable: true
+        enchants:
+          protection: 6
+          unbreaking: 7
+          feather_falling: 5
+          depth_strider: 3
+          mending: 1
+  pickaxe:
+    label: 'Kilof'
+    group: 'tools'
+    gui-slot: 24
+    tiers:
+      '1':
+        name: '<gray>Drewniany Kilof <dark_gray>[I]</dark_gray>'
+        material: 'WOODEN_PICKAXE'
+        cost: 0
+        unbreakable: false
+        enchants:
+          efficiency: 1
+          unbreaking: 1
+      '2':
+        name: '<gray>Kamienny Kilof <dark_gray>[II]</dark_gray>'
+        material: 'STONE_PICKAXE'
+        cost: 2000
+        unbreakable: false
+        enchants:
+          efficiency: 2
+          unbreaking: 2
+      '3':
+        name: '<yellow>Złoty Kilof <dark_gray>[III]</dark_gray>'
+        material: 'GOLDEN_PICKAXE'
+        cost: 5000
+        unbreakable: true
+        enchants:
+          efficiency: 3
+          unbreaking: 3
+          fortune: 1
+      '4':
+        name: '<white>Żelazny Kilof <dark_gray>[IV]</dark_gray>'
+        material: 'IRON_PICKAXE'
+        cost: 10000
+        unbreakable: true
+        enchants:
+          efficiency: 3
+          unbreaking: 3
+          fortune: 1
+      '5':
+        name: '<aqua>Kilof Kopacza <dark_gray>[V]</dark_gray>'
+        material: 'IRON_PICKAXE'
+        cost: 18000
+        unbreakable: true
+        enchants:
+          efficiency: 4
+          unbreaking: 3
+          fortune: 2
+      '6':
+        name: '<aqua>Diamentowy Kilof <dark_gray>[VI]</dark_gray>'
+        material: 'DIAMOND_PICKAXE'
+        cost: 32000
+        unbreakable: true
+        enchants:
+          efficiency: 5
+          unbreaking: 4
+          fortune: 2
+      '7':
+        name: '<blue>Szybki Kilof <dark_gray>[VII]</dark_gray>'
+        material: 'DIAMOND_PICKAXE'
+        cost: 55000
+        unbreakable: true
+        enchants:
+          efficiency: 5
+          unbreaking: 4
+          fortune: 3
+      '8':
+        name: '<light_purple>Kilof Górnika <dark_gray>[VIII]</dark_gray>'
+        material: 'DIAMOND_PICKAXE'
+        cost: 90000
+        unbreakable: true
+        enchants:
+          efficiency: 6
+          unbreaking: 5
+          fortune: 3
+      '9':
+        name: '<dark_purple>Netherytowy Kilof <dark_gray>[IX]</dark_gray>'
+        material: 'NETHERITE_PICKAXE'
+        cost: 145000
+        unbreakable: true
+        enchants:
+          efficiency: 6
+          unbreaking: 5
+          fortune: 4
+      '10':
+        name: '<gold>Kilof 7/4/3 <dark_gray>[X]</dark_gray>'
+        material: 'NETHERITE_PICKAXE'
+        cost: 220000
+        unbreakable: true
+        enchants:
+          efficiency: 7
+          unbreaking: 6
+          fortune: 4
+          mending: 1
+      '11':
+        name: '<red><bold>Kilof Tytana</bold> <dark_gray>[XI]</dark_gray>'
+        material: 'NETHERITE_PICKAXE'
+        cost: 340000
+        unbreakable: true
+        enchants:
+          efficiency: 8
+          unbreaking: 7
+          fortune: 5
+          mending: 1
+      '12':
+        name: '<gradient:#F59E0B:#EF4444><bold>Mityczny Kilof 10/5</bold></gradient> <dark_gray>[XII]</dark_gray>'
+        material: 'NETHERITE_PICKAXE'
+        cost: 520000
+        unbreakable: true
+        enchants:
+          efficiency: 10
+          unbreaking: 8
+          fortune: 5
+          mending: 1
+  sword:
+    label: 'Miecz'
+    group: 'tools'
+    gui-slot: 20
+    tiers:
+      '1':
+        name: '<gray>Drewniany Miecz <dark_gray>[I]</dark_gray>'
+        material: 'WOODEN_SWORD'
+        cost: 0
+        unbreakable: false
+        enchants:
+          sharpness: 1
+          unbreaking: 1
+      '2':
+        name: '<gray>Kamienny Miecz <dark_gray>[II]</dark_gray>'
+        material: 'STONE_SWORD'
+        cost: 2500
+        unbreakable: false
+        enchants:
+          sharpness: 2
+          unbreaking: 2
+      '3':
+        name: '<yellow>Złoty Miecz <dark_gray>[III]</dark_gray>'
+        material: 'GOLDEN_SWORD'
+        cost: 6000
+        unbreakable: true
+        enchants:
+          sharpness: 2
+          unbreaking: 3
+      '4':
+        name: '<white>Żelazny Miecz <dark_gray>[IV]</dark_gray>'
+        material: 'IRON_SWORD'
+        cost: 12000
+        unbreakable: true
+        enchants:
+          sharpness: 3
+          unbreaking: 3
+      '5':
+        name: '<aqua>Hartowany Miecz <dark_gray>[V]</dark_gray>'
+        material: 'IRON_SWORD'
+        cost: 22000
+        unbreakable: true
+        enchants:
+          sharpness: 4
+          unbreaking: 3
+          fire_aspect: 1
+      '6':
+        name: '<aqua>Diamentowy Miecz <dark_gray>[VI]</dark_gray>'
+        material: 'DIAMOND_SWORD'
+        cost: 40000
+        unbreakable: true
+        enchants:
+          sharpness: 4
+          unbreaking: 4
+          fire_aspect: 1
+      '7':
+        name: '<blue>Rycerskie Ostrze <dark_gray>[VII]</dark_gray>'
+        material: 'DIAMOND_SWORD'
+        cost: 70000
+        unbreakable: true
+        enchants:
+          sharpness: 5
+          unbreaking: 4
+          fire_aspect: 1
+          sweeping_edge: 1
+      '8':
+        name: '<light_purple>Elitarny Miecz <dark_gray>[VIII]</dark_gray>'
+        material: 'DIAMOND_SWORD'
+        cost: 115000
+        unbreakable: true
+        enchants:
+          sharpness: 5
+          unbreaking: 5
+          fire_aspect: 2
+          sweeping_edge: 2
+      '9':
+        name: '<dark_purple>Netherytowy Miecz <dark_gray>[IX]</dark_gray>'
+        material: 'NETHERITE_SWORD'
+        cost: 180000
+        unbreakable: true
+        enchants:
+          sharpness: 6
+          unbreaking: 5
+          fire_aspect: 2
+          sweeping_edge: 2
+      '10':
+        name: '<gold>Królewskie Ostrze <dark_gray>[X]</dark_gray>'
+        material: 'NETHERITE_SWORD'
+        cost: 280000
+        unbreakable: true
+        enchants:
+          sharpness: 7
+          unbreaking: 6
+          fire_aspect: 2
+          sweeping_edge: 3
+          mending: 1
+      '11':
+        name: '<red><bold>Smoczy Miecz</bold> <dark_gray>[XI]</dark_gray>'
+        material: 'NETHERITE_SWORD'
+        cost: 420000
+        unbreakable: true
+        enchants:
+          sharpness: 8
+          unbreaking: 7
+          fire_aspect: 2
+          sweeping_edge: 3
+          mending: 1
+      '12':
+        name: '<gradient:#F59E0B:#EF4444><bold>Mityczne Ostrze BoxPvP</bold></gradient> <dark_gray>[XII]</dark_gray>'
+        material: 'NETHERITE_SWORD'
+        cost: 650000
+        unbreakable: true
+        enchants:
+          sharpness: 10
+          unbreaking: 8
+          fire_aspect: 3
+          sweeping_edge: 3
+          mending: 1
+  elytra:
+    label: 'Elytra'
+    group: 'special'
+    gui-slot: 22
+    tiers:
+      '1':
+        name: '<gray>Zwykła Elytra <dark_gray>[I]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 0
+        unbreakable: false
+        enchants:
+          unbreaking: 1
+      '2':
+        name: '<gray>Lekka Elytra <dark_gray>[II]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 5000
+        unbreakable: false
+        enchants:
+          unbreaking: 2
+      '3':
+        name: '<white>Wzmocniona Elytra <dark_gray>[III]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 12000
+        unbreakable: false
+        enchants:
+          unbreaking: 3
+          protection: 1
+      '4':
+        name: '<yellow>Lotna Elytra <dark_gray>[IV]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 24000
+        unbreakable: false
+        enchants:
+          unbreaking: 3
+          protection: 2
+      '5':
+        name: '<aqua>Szybka Elytra <dark_gray>[V]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 45000
+        unbreakable: true
+        enchants:
+          unbreaking: 4
+          protection: 2
+      '6':
+        name: '<aqua>Pancerna Elytra <dark_gray>[VI]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 75000
+        unbreakable: true
+        enchants:
+          unbreaking: 4
+          protection: 3
+      '7':
+        name: '<blue>Rycerska Elytra <dark_gray>[VII]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 120000
+        unbreakable: true
+        enchants:
+          unbreaking: 5
+          protection: 4
+      '8':
+        name: '<light_purple>Elitarna Elytra <dark_gray>[VIII]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 185000
+        unbreakable: true
+        enchants:
+          unbreaking: 5
+          protection: 4
+      '9':
+        name: '<dark_purple>Netherytowa Elytra <dark_gray>[IX]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 270000
+        unbreakable: true
+        enchants:
+          unbreaking: 6
+          protection: 5
+      '10':
+        name: '<gold>Królewskie Skrzydła <dark_gray>[X]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 390000
+        unbreakable: true
+        enchants:
+          unbreaking: 6
+          protection: 6
+          mending: 1
+      '11':
+        name: '<red><bold>Skrzydła Feniksa</bold> <dark_gray>[XI]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 550000
+        unbreakable: true
+        enchants:
+          unbreaking: 7
+          protection: 7
+          mending: 1
+      '12':
+        name: '<gradient:#F59E0B:#EF4444><bold>Skrzydła Smoka</bold></gradient> <dark_gray>[XII]</dark_gray>'
+        material: 'ELYTRA'
+        cost: 800000
+        unbreakable: true
+        enchants:
+          unbreaking: 8
+          protection: 8
+          mending: 1

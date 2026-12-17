@@ -1,0 +1,24 @@
+name: BoxUlepsz
+version: '1.0.0'
+main: pl.boxpvp.ulepsz.BoxUpgradePlugin
+api-version: '26.4'
+authors: [BoxPvPStudio]
+description: System ulepszania setu, kilofa, miecza i elytry za pieniądze (Vault).
+softdepend: [Vault]
+
+commands:
+  ulepsz:
+    description: Otwiera menu ulepszeń ekwipunku BoxPvP
+    aliases: [ulpesz, upgrade, ulepszenia]
+    permission: boxulepsz.use
+  ulepszadmin:
+    description: Zarządzanie pluginem BoxUlepsz
+    permission: boxulepsz.admin
+
+permissions:
+  boxulepsz.use:
+    description: Pozwala korzystać z /ulepsz
+    default: true
+  boxulepsz.admin:
+    description: Pozwala przeładować konfigurację (/ulepszadmin reload)
+    default: op
